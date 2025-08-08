@@ -24,7 +24,6 @@ export async function addTask(task: string) {
         .insert([
             {
                 task:task,
-                completion:false
             }
         ]);
 }
